@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Fangshi Notes logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4B9B82"/>
+      <stop offset="100%" stop-color="#2D6B58"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="40" fill="url(#bg)"/>
+  <!-- Book icon -->
+  <g transform="translate(100,100)" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left page -->
+    <path d="M-45,-30 v70 a10,10 0 0,0 10,10 h35 v-80 z"/>
+    <!-- Right page -->
+    <path d="M0,-30 v70 a10,10 0 0,0 10,10 h35 v-80 z"/>
+    <!-- Spine -->
+    <line x1="0" y1="-30" x2="0" y2="50"/>
+    <!-- Lines on left page -->
+    <line x1="-30" y1="-10" x2="-10" y2="-10" stroke-width="4"/>
+    <line x1="-30" y1="5" x2="-10" y2="5" stroke-width="4"/>
+    <line x1="-30" y1="20" x2="-10" y2="20" stroke-width="4"/>
+    <!-- Lines on right page -->
+    <line x1="10" y1="-10" x2="30" y2="-10" stroke-width="4"/>
+    <line x1="10" y1="5" x2="30" y2="5" stroke-width="4"/>
+    <line x1="10" y1="20" x2="30" y2="20" stroke-width="4"/>
+    <!-- Star on cover -->
+    <polygon points="-30,-55 -28,-48 -22,-48 -27,-43 -25,-36 -30,-40 -35,-36 -33,-43 -38,-48 -32,-48" fill="white" stroke="none"/>
+  </g>
+</svg>
